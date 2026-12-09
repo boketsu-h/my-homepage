@@ -1,17 +1,18 @@
+
 media:
   - name: blog_images
     label: ブログ画像
     input: images/uploads
     output: /my-homepage/images/uploads
     categories: [image]
-    rename: safe
+    rename: false
 
   - name: gallery_images
     label: ギャラリー画像
     input: images/gallery
     output: /my-homepage/images/gallery
     categories: [image]
-    rename: safe
+    rename: false
 
 
 content:
@@ -55,7 +56,7 @@ content:
         options:
           format: markdown
           media: blog_images
-          rename: safe
+          rename: false
           switcher: true
 
 
@@ -67,9 +68,9 @@ content:
     path: _gallery
     format: yaml-frontmatter
 
-　filename:
- 　 template: "{year}-{month}-{day}-{hour}-{minute}-{second}.md"
-　  field: false
+    filename:
+      template: "{year}-{month}-{day}-{hour}-{minute}-{second}.md"
+      field: false
 
     view:
       primary: title
@@ -100,6 +101,7 @@ content:
         required: true
         options:
           media: gallery_images
+          rename: false
 
       - name: description
         label: コメント
@@ -118,7 +120,3 @@ content:
         label: おすすめ作品
         type: boolean
         default: false
-        
-      filename:
-        template: "{year}-{month}-{day}-{hour}-{minute}-{second}.md"
-        field: false
