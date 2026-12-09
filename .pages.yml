@@ -118,3 +118,7 @@ content:
         label: おすすめ作品
         type: boolean
         default: false
+        
+      filename:
+        template: "{year}-{month}-{day}-{hour}-{minute}-{second}.md"
+        field: false
